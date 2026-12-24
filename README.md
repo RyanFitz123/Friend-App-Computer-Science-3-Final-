@@ -8,6 +8,8 @@ This button does what it says and nothing more so you can not see it if you don'
 There are some users premade for the program. Their users are "Ryan", "Allie", "Luna", "Jamie", "Melissa".
 They all have the same password "pass".
 
+This application features a user database where users can sign up and login. After logging in a user can friend other users or remove them as friends. There are lines already written so that it prints the graph and other statements to the console. You can also manually print a graph via the "Print Graph To Console" button. The graph is represented as an adjacency list and shows the a the friends of all the users.
+
 There is a bug that occurs when a newly created user signs in then signs out. After they do that they can not sign in again and are not recognized.
 
 [Video Presentation](https://youtu.be/SUgpySFPPm8?si=7-UjNOBW8fdBL0EX)
