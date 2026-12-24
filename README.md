@@ -1,5 +1,6 @@
 # Friend-App-Computer-Science-3-Final-
-This is the final project for my Computer Science 3 class which covers graphing and hashmaps
+This is the final project for my Computer Science 3 class which covers graphing and hashmaps. This was a solo project.
+There is a PowerPoint presentation, Word paper, and video that explain the program and thought processes.
 
 To run the application you just need to install the zip "FriendApp". 
 There is a button in the program that says "Print Graph To Console". 
